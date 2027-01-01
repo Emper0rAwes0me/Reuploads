@@ -1117,7 +1117,7 @@ if (CoreGui:FindFirstChild("DendroESP")) then CoreGui.DendroESP:Destroy(); end;
 SetupViewport();
 DendroESP.MousePos = GetMousePos();
 _G.DendroESP = DendroESP;
-_G.DendroESPConnection = RunService.RenderStepped:Connect(function()
+_G.DendroESPConnection = RunService.Heartbeat:Connect(function()
     --//Preparing\\--
     local MousePos = GetMousePos();
     DendroESP.MousePos = MousePos;
